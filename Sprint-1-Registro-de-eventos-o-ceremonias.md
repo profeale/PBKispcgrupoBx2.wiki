@@ -16,3 +16,10 @@ Borrador #pasen los aportes al archivo de drive
 # Daily 13
 # Daily 14
 # Daily 15
+
+
+## Que salió Bien
+
+## Que podemos mejorar
+
+## Plan de acción
