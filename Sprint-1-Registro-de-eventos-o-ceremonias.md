@@ -6,8 +6,13 @@ Borrador #pasen los aportes al archivo de drive
 
 # Daily 2
 - Se terminan de definir los dos grupos. El primero estará enfocado en el front y el otro en el back. Se definen los pasos a seguir para cada grupo. No hay avances significativos en cuanto los puntos pendientes del sprint 0
+
 # Daily 3
+- Se presentan las primeras ideas de front y back por parte de cada grupo.
+
 # Daily 4
+- No hay avances significativos tanto en la parte de front, back ni en los pendientes del sprint anterior por lo que se proponen 3 coordinadores uno por cada parte.
+
 # Daily 5
 # Daily 6
 # Daily 7
