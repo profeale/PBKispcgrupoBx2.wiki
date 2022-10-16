@@ -2,7 +2,10 @@ Borrador #pasen los aportes al archivo de drive
 03/10/2022 -  Fecha de Fin = 17/10/2022 (15 días)
 
 # Daily 1 (03-10-2022)
+- Primera reunión general del sprint por meet. Nos juntamos para ver las observaciones realizadas por la profesora respecto al sprint 0. Nos repartimos los diferentes puntos a revisar. Pensando en el sprint 1 se propone la división del grupo en dos para que cada uno pueda enfocarse en frontend y backend (aunque se aclara que todos deben estar conocer como va avanzando cada parte del proyecto).
+
 # Daily 2
+- Se terminan de definir los dos grupos. El primero estará enfocado en el front y el otro en el back. Se definen los pasos a seguir para cada grupo. No hay avances significativos en cuanto los puntos pendientes del sprint 0
 # Daily 3
 # Daily 4
 # Daily 5
