@@ -23,7 +23,7 @@ Borrador #pasen los aportes al archivo de drive
 # Daily 10
 - Se presento y se comentó sobre el avance de la barra de navegación y de las diferentes páginas del sitio, se hablo sobre la necesidad de unificar algunos criterios de cara al diseño de la web. Sigue sin asignarse “quienes somos”. En cuanto al back se revisó el modelo ER de la BD, además se debatió sobre la abstracción y modularización en MVC.
 # Daily 11
--Se plantea un diagrama para la funcionalidad de la web para que el team front pueda seguir trabajando.
+-Se replantea el diagrama para la navegabilidad de la web para que el team front pueda seguir trabajando.
 # Daily 12
 # Daily 13
 - Se revisaron algunas dudas respecto a las cuestiones pendientes del sprint 0. Se fijó la hora del meet del dia siguiente para las 20 hs.
