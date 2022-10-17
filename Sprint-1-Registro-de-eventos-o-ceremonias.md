@@ -25,6 +25,7 @@ Borrador #pasen los aportes al archivo de drive
 # Daily 12
 # Daily 13
 # Daily 14
+-Tercera reunión general del sprint por meet. La reunión tuvo dos momentos, en un primer momento el grupo enfocado en el front presenta las páginas del sitio que se estaban trabajando, por un error de comunicación se reasigna una de las páginas (quienes somos), nos comprometemos a mejorar la comunicación interna. En cuanto al back, se presentaron los modelos trabajados. Se habló respecto al avance del MVC. Se habla sobre la necesidad de ordenarse para completar lo pendiente respecto del sprint 0. 
 # Daily 15
 
 
