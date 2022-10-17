@@ -15,7 +15,7 @@ Borrador #pasen los aportes al archivo de drive
 
 # Daily 5
 # Daily 6
-Se presentaron las opciones para el logo del proyecto para usar en el sitio. Se votó una de las opciones. Se debatieron algunos de los puntos del sprint anterior. Quedó establecida una reunión por meet para el día siguiente.
+- Se presentaron las opciones para el logo del proyecto para usar en el sitio. Se votó una de las opciones. Se debatieron algunos de los puntos del sprint anterior. Quedó establecida una reunión por meet para el día siguiente.
 # Daily 7
 - Varios tuvieron inconvenientes para poder conectarse por lo que el meet pasó para el día siguiente. Se aprovecha para comentar la necesidad de que todos entren al repositorio e interactúen y realicen los aportes también ahí, no solo en las reuniones.
 # Daily 8
