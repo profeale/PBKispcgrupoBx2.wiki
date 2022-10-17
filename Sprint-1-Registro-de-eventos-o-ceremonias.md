@@ -35,6 +35,6 @@ Borrador #pasen los aportes al archivo de drive
 ## Que salió Bien
 
 ## Que podemos mejorar
-- Podemos mejorar la comunicación y organización para futuras reuniones.  
+- Podemos mejorar la comunicación y organización para futuras reuniones y/o trabajos, evitando así la finalización de las mismas en el tiempo justo.
 
 ## Plan de acción
