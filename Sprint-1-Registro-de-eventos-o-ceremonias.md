@@ -19,6 +19,7 @@ Borrador #pasen los aportes al archivo de drive
 # Daily 7
 - Varios tuvieron inconvenientes para poder conectarse por lo que el meet pasó para el día siguiente. Se aprovecha para comentar la necesidad de que todos entren al repositorio e interactúen y realicen los aportes también ahí, no solo en las reuniones.
 # Daily 8
+-Segunda reunión general del sprint por meet. Nos juntamos casi todos los integrantes. El grupo enfocado en el front presenta las páginas del sitio que se están trabajando, se solicita ayuda a dos personas del back. En relación al back, se presentaron las primeras ideas de los modelos trabajados. En cuanto a las observaciones realizadas por la profesora respecto al sprint 0 , varios solicitan revisar el tema de asignación y distribución de las issues a cada miembro. Queda establecido el próximo meet para el sábado 15.
 # Daily 9
 # Daily 10
 - Se presento y se comentó sobre el avance de la barra de navegación y de las diferentes páginas del sitio, se hablo sobre la necesidad de unificar algunos criterios de cara al diseño de la web. Sigue sin asignarse “quienes somos”. En cuanto al back se revisó el modelo ER de la BD, además se debatió sobre la abstracción y modularización en MVC.
