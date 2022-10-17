@@ -22,6 +22,7 @@ Borrador #pasen los aportes al archivo de drive
 # Daily 9
 # Daily 10
 # Daily 11
+-Se plantea un diagrama para la funcionalidad de la web para que el team front pueda seguir trabajando
 # Daily 12
 # Daily 13
 - Se revisaron algunas dudas respecto a las cuestiones pendientes del sprint 0. Se fijó la hora del meet del dia siguiente para las 20 hs
