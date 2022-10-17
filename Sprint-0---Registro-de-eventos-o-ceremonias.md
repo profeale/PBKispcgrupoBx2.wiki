@@ -8,7 +8,7 @@
 ## Daily 4
 - No se logró avances significativos en las tareas asignadas. Cada subgrupo se compromete en terminar su parte en los próximos 2 días.
 ## Daily 5
-- No se realiza reunión ya que casi nadie podía.
+- Se trabajó con las ideas de cada una de las páginas del proyecto desde el punto de vista del front. En cuanto al back se debatió sobre los modelos.
 ## Daily 6
 - Se realiza la revisión del trabajo realizado y lo pendiente de la sección 1 (introducción) del documento. Se planifica la siguiente sección 
 ## Daily 7
