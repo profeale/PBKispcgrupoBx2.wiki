@@ -17,6 +17,7 @@ Borrador #pasen los aportes al archivo de drive
 # Daily 6
 
 # Daily 7
+- Varios tuvieron inconvenientes para poder conectarse por lo que el meet pasó para el día siguiente. Se aprovecha para comentar la necesidad de que todos entren al repositorio e interactúen y realicen los aportes también ahí, no solo en las reuniones.
 # Daily 8
 # Daily 9
 # Daily 10
