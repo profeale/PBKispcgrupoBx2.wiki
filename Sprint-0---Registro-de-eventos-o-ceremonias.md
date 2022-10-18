@@ -16,7 +16,7 @@
 ## Daily 8
 - Segunda reunión general por meet. Se revisa la versión final de cada parte la sección 1 (introducción). En cuanto a la sección 2 se dividen las secciones, surgen algunas dudas sobre algunos puntos (la mayoría son aclaradas en el momento, quedan otras que se preguntará y revisará el material para ser aclaradas). Se detectaron algunos errores en el documento que serán revisados por los responsables.
 ## Daily 9
-- No hay avances significativos. Se expresa la necesidad de mayor compromiso a la hora de la realización de las tareas divididas para llegar con tiempo y en todo caso que se pida ayuda de ser necesario.
+- No hay avances significativos en esta reunión. Se expresa la necesidad de mayor compromiso de los integrantes a la hora de la realización de las tareas divididas para llegar con tiempo y  si alguien necesita ayuda que lo solicite.
 ## Daily 10
 - No se realiza reunión ya que solo 2 podían.
 ## Daily 11
